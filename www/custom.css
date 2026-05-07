@@ -1,0 +1,323 @@
+/* ============================================================
+   Run Tracker Dashboard — Appsilon-inspired design system
+   Palette: navy #15354A | blue #0099F9 | yellow #FCD73D
+            rose #FF364A | purple #770F7C | ash #E3E7E9
+   Font: Maven Pro (Google Fonts)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;700&display=swap');
+
+/* ── CSS variables ─────────────────────────────────────────── */
+:root {
+  --blue:      #0099F9;
+  --navy:      #15354A;
+  --yellow:    #FCD73D;
+  --rose:      #FF364A;
+  --purple:    #770F7C;
+  --gray-dark: #525252;
+  --gray:      #6E757B;
+  --ash:       #B3B8BA;
+  --ash-light: #E3E7E9;
+  --white:     #FFFFFF;
+  --bg:        #EEF2F5;
+  --shadow-sm: 0 2px 8px -2px rgba(82,82,82,0.30);
+  --shadow-lg: 0 4px 25px 0  rgba(82,82,82,0.10);
+  --r-sm:  6px;
+  --r-lg: 10px;
+}
+
+/* ── Global typography ─────────────────────────────────────── */
+body,
+.content-wrapper,
+.main-sidebar,
+.main-header,
+.form-control,
+.selectize-input,
+button,
+label {
+  font-family: 'Maven Pro', sans-serif !important;
+}
+
+/* ── Header ────────────────────────────────────────────────── */
+.skin-blue .main-header .logo {
+  background-color: var(--navy) !important;
+  font-family: 'Maven Pro', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 17px !important;
+  letter-spacing: 0.4px;
+  border-bottom: none;
+}
+
+.skin-blue .main-header .logo:hover {
+  background-color: var(--navy) !important;
+}
+
+.skin-blue .main-header .navbar {
+  background-color: var(--navy) !important;
+  border-bottom: 3px solid var(--blue);
+}
+
+.skin-blue .main-header .navbar .sidebar-toggle:hover {
+  background-color: rgba(255,255,255,0.10) !important;
+}
+
+/* ── Sidebar ───────────────────────────────────────────────── */
+.skin-blue .main-sidebar {
+  background-color: #1b3f5c !important;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.18);
+}
+
+.skin-blue .sidebar-menu > li > a {
+  font-weight: 500 !important;
+  color: rgba(255,255,255,0.72) !important;
+  border-left: 3px solid transparent !important;
+  transition: background 0.18s, color 0.18s, border-color 0.18s;
+}
+
+.skin-blue .sidebar-menu > li > a:hover {
+  background-color: rgba(255,255,255,0.07) !important;
+  color: #fff !important;
+  border-left-color: var(--blue) !important;
+}
+
+.skin-blue .sidebar-menu > li.active > a,
+.skin-blue .sidebar-menu > li.active > a:focus,
+.skin-blue .sidebar-menu > li.active > a:hover {
+  background-color: rgba(0,153,249,0.18) !important;
+  border-left: 3px solid var(--blue) !important;
+  color: #fff !important;
+}
+
+/* Sidebar section label */
+.sidebar h4 {
+  color: var(--ash) !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  padding: 0 15px;
+  margin: 10px 0 6px;
+}
+
+.sidebar hr {
+  border-color: rgba(255,255,255,0.10);
+  margin: 12px 0;
+}
+
+/* Sidebar control labels */
+.sidebar .control-label,
+.sidebar label {
+  color: rgba(255,255,255,0.80) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2px;
+}
+
+/* Sidebar radio buttons */
+.sidebar .radio label {
+  color: rgba(255,255,255,0.80) !important;
+}
+
+/* Sidebar select */
+.sidebar .selectize-input {
+  background-color: rgba(255,255,255,0.08) !important;
+  border: 1px solid rgba(255,255,255,0.18) !important;
+  color: #fff !important;
+  border-radius: var(--r-sm) !important;
+  box-shadow: none !important;
+}
+
+/* IonRange slider track & handle */
+.sidebar .irs-bar,
+.sidebar .irs-bar-edge {
+  background: var(--blue) !important;
+  border-color: var(--blue) !important;
+}
+.sidebar .irs-slider {
+  background: var(--blue) !important;
+}
+.sidebar .irs-from, .sidebar .irs-to, .sidebar .irs-single {
+  background: var(--navy) !important;
+}
+
+/* Download button */
+.sidebar .shiny-download-link {
+  display: block;
+  background-color: rgba(255,255,255,0.07);
+  color: rgba(255,255,255,0.85) !important;
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: var(--r-sm);
+  width: calc(100% - 30px);
+  margin: 4px 15px;
+  padding: 7px 12px;
+  text-align: center;
+  font-weight: 500;
+  transition: background 0.18s;
+}
+
+.sidebar .shiny-download-link:hover {
+  background-color: rgba(255,255,255,0.14);
+  color: #fff !important;
+  text-decoration: none;
+}
+
+/* Update View button */
+.sidebar .btn-primary {
+  background-color: var(--blue) !important;
+  border-color: var(--blue) !important;
+  border-radius: var(--r-sm) !important;
+  width: calc(100% - 30px);
+  margin: 4px 15px;
+  font-weight: 600 !important;
+  letter-spacing: 0.3px;
+  transition: background 0.18s, border-color 0.18s;
+}
+
+.sidebar .btn-primary:hover {
+  background-color: #007acc !important;
+  border-color: #007acc !important;
+}
+
+/* ── Content area ──────────────────────────────────────────── */
+.content-wrapper {
+  background-color: var(--bg) !important;
+}
+
+/* Tab page headings */
+.content-wrapper h2 {
+  font-family: 'Maven Pro', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 21px !important;
+  color: var(--navy);
+  margin: 4px 0 18px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--blue);
+  display: inline-block;
+}
+
+/* ── Boxes ─────────────────────────────────────────────────── */
+.box {
+  border-radius: var(--r-sm) !important;
+  box-shadow: var(--shadow-sm) !important;
+  border-top: none !important;
+  border: 1px solid var(--ash-light) !important;
+  background-color: var(--white);
+  margin-bottom: 18px;
+}
+
+.box-header {
+  border-bottom: 1px solid var(--ash-light) !important;
+  padding: 11px 16px !important;
+  border-radius: var(--r-sm) var(--r-sm) 0 0;
+}
+
+.box-header .box-title {
+  font-family: 'Maven Pro', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: var(--navy) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+/* Solid primary (navy header) */
+.box.box-solid.box-primary > .box-header {
+  background-color: var(--navy) !important;
+  background:       var(--navy) !important;
+  border-radius: var(--r-sm) var(--r-sm) 0 0 !important;
+}
+.box.box-solid.box-primary > .box-header .box-title {
+  color: #fff !important;
+}
+
+/* Solid info (blue header) */
+.box.box-solid.box-info > .box-header {
+  background-color: var(--blue) !important;
+  background:       var(--blue) !important;
+  border-radius: var(--r-sm) var(--r-sm) 0 0 !important;
+}
+.box.box-solid.box-info > .box-header .box-title {
+  color: #fff !important;
+}
+
+/* Solid success (green header) */
+.box.box-solid.box-success > .box-header {
+  background-color: #1e9e5c !important;
+  background:       #1e9e5c !important;
+  border-radius: var(--r-sm) var(--r-sm) 0 0 !important;
+}
+.box.box-solid.box-success > .box-header .box-title {
+  color: #fff !important;
+}
+
+/* ── Tables ────────────────────────────────────────────────── */
+.table {
+  font-family: 'Maven Pro', sans-serif;
+  font-size: 13px;
+}
+
+.table thead th {
+  background-color: var(--navy) !important;
+  color: #fff !important;
+  font-weight: 600;
+  border: none !important;
+  padding: 10px 13px !important;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f7fafc;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(0,153,249,0.05);
+}
+
+.table tbody td {
+  padding: 9px 13px !important;
+  border-color: var(--ash-light) !important;
+  vertical-align: middle;
+  color: var(--gray-dark);
+}
+
+/* ── Key metrics verbatim output ───────────────────────────── */
+pre.shiny-text-output {
+  background-color: #f7fafc;
+  border: 1px solid var(--ash-light);
+  border-radius: var(--r-sm);
+  font-family: 'Maven Pro', sans-serif !important;
+  font-size: 14px;
+  line-height: 2;
+  color: var(--navy);
+  padding: 14px 18px;
+}
+
+/* ── Leaflet map ───────────────────────────────────────────── */
+.leaflet-container {
+  border-radius: 0 0 var(--r-sm) var(--r-sm);
+}
+
+/* ── Help tab ──────────────────────────────────────────────── */
+.tab-pane h4 {
+  color: var(--navy);
+  font-weight: 700;
+  margin: 18px 0 6px;
+  font-size: 15px;
+}
+
+.tab-pane p,
+.tab-pane li {
+  color: var(--gray-dark);
+  line-height: 1.65;
+  font-size: 13.5px;
+}
+
+/* ── Footer ────────────────────────────────────────────────── */
+.main-footer {
+  background-color: var(--navy) !important;
+  color: rgba(255,255,255,0.55) !important;
+  font-size: 12px !important;
+  border-top: none !important;
+}

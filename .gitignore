@@ -1,0 +1,29 @@
+# ── R ───────────────────────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# ── renv ────────────────────────────────────────────────────────────────────
+# Library is platform-specific — restore with renv::restore()
+renv/library/
+renv/staging/
+renv/python/
+renv/sandbox/
+# These must be committed so CI can bootstrap renv
+!renv/activate.R
+!renv/settings.json
+!renv/settings.dcf
+
+# ── Shiny deployment manifest ────────────────────────────────────────────────
+rsconnect/
+
+# ── Secrets / environment ────────────────────────────────────────────────────
+.env
+*.env
+.Renviron
+
+# ── OS artefacts ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
