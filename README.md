@@ -108,7 +108,7 @@ install.packages(c(
 
 ### From RStudio
 
-1. Open `runners_app_new.Rproj` in RStudio
+1. Open `runners_app.Rproj` in RStudio
 2. Open `app.R`
 3. Click **Run App** in the top-right corner of the editor, or run:
 
@@ -119,14 +119,14 @@ shiny::runApp()
 ### From the R console
 
 ```r
-setwd("path/to/runners_app_new")
+setwd("path/to/runners_app")
 shiny::runApp()
 ```
 
 ### From the terminal
 
 ```bash
-Rscript -e "shiny::runApp('path/to/runners_app_new')"
+Rscript -e "shiny::runApp('path/to/runners_app')"
 ```
 
 The app will open in your default browser (or the RStudio Viewer pane). The data loading step runs on startup and typically completes in under a second for 30 runs.
@@ -274,10 +274,10 @@ Each CSV file in the `data/` folder represents one run. Files must contain exact
 ## Project Structure
 
 ```
-runners_app_new/
+runners_app/
 ├── app.R                   # Main application (UI + server)
 ├── USER_GUIDE.Rmd          # Extended user documentation (Rmd format)
-├── runners_app_new.Rproj   # RStudio project file
+├── runners_app.Rproj       # RStudio project file
 ├── renv.lock               # Package version lockfile
 ├── renv/                   # renv environment
 ├── data/
